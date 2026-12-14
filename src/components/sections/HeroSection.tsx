@@ -52,7 +52,7 @@ export function HeroSection() {
             transition={{ duration: 0.7, ease: easeOutExpo, delay: 0.2 }}
             className="text-xs uppercase tracking-[0.25em] text-paper-mute"
           >
-            Lead UX · Strategic · 13+ years
+            Principal UX Designer · Enterprise & AI · 14+ years
           </motion.p>
 
           <h1 className="mt-4 font-serif-italic text-5xl leading-[1.02] text-balance text-paper sm:text-6xl md:text-7xl lg:text-[5.5rem]">
@@ -83,12 +83,12 @@ export function HeroSection() {
             transition={{ duration: 0.9, ease: easeOutExpo, delay: 0.85 }}
             className="mx-auto mt-6 max-w-xl text-pretty text-base leading-relaxed text-paper md:mx-0 md:text-lg"
           >
-            Lead UX for the{" "}
+            I design the{" "}
             <strong className="text-paper">
-              enterprise platforms global businesses depend on
-            </strong>{" "}
-            — and the{" "}
-            <em className="font-serif-italic text-paper">AI moments</em>{" "}
+              enterprise platforms global businesses run on
+            </strong>
+            , and the{" "}
+            <em className="font-serif-italic text-paper">AI</em>{" "}
             inside them.
           </motion.p>
 
@@ -98,12 +98,13 @@ export function HeroSection() {
             transition={{ duration: 0.9, ease: easeOutExpo, delay: 0.95 }}
             className="mx-auto mt-4 max-w-xl text-pretty text-base leading-relaxed text-paper-dim md:mx-0 md:text-lg"
           >
-            13+ years leading UX across{" "}
-            <strong className="text-paper">enterprise operations</strong>,{" "}
-            <strong className="text-paper">B2B ecosystems</strong>, and{" "}
-            <strong className="text-paper">brand experiences</strong> —
-            turning fragmented, multi-stakeholder workflows into surfaces
-            that ship, scale, and earn trust.
+            <strong className="text-paper">10+ enterprise applications</strong>
+            , from{" "}
+            <strong className="text-paper">manufacturing command centers</strong>{" "}
+            to{" "}
+            <strong className="text-paper">AI-powered marketing tools</strong>.
+            I turn complex, multi-team workflows into simple products people
+            trust and actually use.
           </motion.p>
 
           <motion.div

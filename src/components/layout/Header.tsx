@@ -7,8 +7,8 @@ const navItems = [
   { label: "About", href: "#about" },
   {
     label: "Resume",
-    href: "/Dileep-Kumar-P-Resume.pdf",
-    download: "Dileep-Kumar-P-Resume.pdf",
+    href: "/Dileep-UX-Resume.pdf",
+    download: "Dileep-UX-Resume.pdf",
   },
 ];
 
