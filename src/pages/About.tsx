@@ -93,7 +93,7 @@ function Hero() {
               transition={{ duration: 1, ease: easeOutExpo, delay: 0.25 }}
               className="mt-4 max-w-3xl font-serif-italic text-5xl leading-[1.05] text-balance text-paper md:text-6xl lg:text-7xl"
             >
-              Designing for outcomes that hold.
+              Making complex work feel simple.
             </motion.h1>
 
             <motion.p
@@ -102,13 +102,12 @@ function Hero() {
               transition={{ duration: 0.9, ease: easeOutExpo, delay: 0.45 }}
               className="mt-6 max-w-2xl text-pretty text-base leading-relaxed text-paper-dim md:text-lg"
             >
-              Lead UX Designer with{" "}
-              <strong className="text-paper">13+ years</strong> of experience
-              crafting enterprise-grade and AI-driven digital experiences for
-              global organisations. I specialise in turning complex business
-              workflows into intuitive, scalable, user-centric products that
-              drive measurable outcomes — and in mentoring the teams that ship
-              them.
+              I&rsquo;m a Principal UX Designer with{" "}
+              <strong className="text-paper">14+ years</strong> of experience
+              designing enterprise platforms and AI-powered products for
+              global organisations. I&rsquo;m happiest when a messy,
+              multi-team process turns into something that just makes sense to
+              the people using it.
             </motion.p>
 
             <motion.p
@@ -117,12 +116,25 @@ function Hero() {
               transition={{ duration: 0.9, ease: easeOutExpo, delay: 0.55 }}
               className="mt-4 max-w-2xl text-pretty text-base leading-relaxed text-paper-dim md:text-lg"
             >
-              My work spans B2B platforms, enterprise tooling, AI-driven
-              product surfaces, brand experiences, and the design systems that
-              tie them together — across personal care, manufacturing,
-              after-sales, and learning. I lead UX strategy, build systems,
-              and partner closely with product, engineering, ML, and brand
-              stakeholders to align user need with business intent.
+              My work spans manufacturing command centers, warranty and
+              after-sales systems, B2B learning platforms, and{" "}
+              <em className="font-serif-italic text-paper">Creative Studio</em>
+              , a generative AI platform that helps consumer goods teams
+              create on-brand marketing content at scale. Along the way
+              I&rsquo;ve built design systems, run workshops that get product,
+              engineering and business teams agreeing early, and mentored 10
+              designers.
+            </motion.p>
+
+            <motion.p
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.9, ease: easeOutExpo, delay: 0.65 }}
+              className="mt-4 max-w-2xl text-pretty text-base leading-relaxed text-paper-dim md:text-lg"
+            >
+              Lately I&rsquo;ve been focused on how AI changes the way we
+              design and build: using the BMAD Method and AI agents to go from
+              idea to tested prototype much faster.
             </motion.p>
 
             <motion.div
